@@ -1,0 +1,2 @@
+# Diamond-pattern-
+Diamond pattern 
